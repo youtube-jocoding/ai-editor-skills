@@ -1,0 +1,7 @@
+[
+  {"term": "민준호", "type": "character", "short": ["준호"], "note": "심장외과 전문의 (유연석)",
+   "source": {"kind": "web", "ref": "https://example.com/cast"}},
+  {"term": "상천경찰서", "type": "place", "source": {"kind": "web", "ref": "https://example.com/cast"}},
+  {"term": "유연석", "type": "actor", "ja": {"text": "ユ・ヨンソク", "reading": "ゆ・よんそく"},
+   "source": {"kind": "web", "ref": "https://example.com/cast"}}
+]
