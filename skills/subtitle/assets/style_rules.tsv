@@ -1,0 +1,8 @@
+# regex<TAB>replacement<TAB>comment
+# Deterministic spelling rules applied by finalize.py after the judge (flag: style_rule).
+# Every line starting with # is ignored. Ship EMPTY: add a rule only after it shows up repeatedly
+# in the editors' correction log AND holds on a video it was not derived from.
+#
+# Tried and rejected on the bench (2026-11): it fixed 3 cues on the video it came from and broke
+# 3 cues on the next one, because the channel writes both 것 같아 and 거 같아.
+# 것 같	거 같	ASR writes 것 같아; subtitles sometimes write 거 같아

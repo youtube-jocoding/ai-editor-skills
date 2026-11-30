@@ -1,0 +1,5 @@
+# subtitle, cloud recognisers only (Scribe + MAI). Installs in seconds; no local models.
+# Use with AIEDITOR_SUBTITLE_LEGS=scribe,mai (or --legs scribe,mai). The full set is requirements.txt.
+requests>=2.31
+rapidfuzz>=3.0
+soundfile>=0.12

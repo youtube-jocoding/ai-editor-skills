@@ -1,0 +1,10 @@
+# core (always)
+requests>=2.31
+rapidfuzz>=3.0
+# local recognisers (Apple Silicon / MLX). Needed for --local-only; optional otherwise.
+mlx-whisper>=0.4
+mlx-audio>=0.2
+# optional: --separate (local vocal separation)
+demucs>=4.0
+torchcodec
+soundfile>=0.12

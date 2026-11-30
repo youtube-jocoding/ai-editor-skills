@@ -1,0 +1,7 @@
+# One term per line. Lines starting with # are ignored.
+# Put the film/drama title, character names, actor names, places, and channel-specific words.
+# Up to 100 terms are sent to Scribe as key terms; all of them are shown to the judge.
+# Optional correction form:  wrong => right   (only the right-hand side biases the recognisers)
+작품 제목
+주인공 이름
+배우 이름

@@ -1,0 +1,15 @@
+{
+ "schema": "aieditor.glossary/1",
+ "kind": "channel",
+ "slug": "_channel",
+ "title": {
+  "ko": null,
+  "ja": null,
+  "ja_reading": null
+ },
+ "updated": "2026-11-30",
+ "terms": [],
+ "stoplist": [],
+ "conventions": {},
+ "suggested": []
+}

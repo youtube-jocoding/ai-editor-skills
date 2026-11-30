@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>자막 검수</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+
+<header class="top">
+  <div class="top-title">
+    <h1>자막 검수</h1>
+    <span id="fileName" class="file"></span>
+  </div>
+  <div class="top-progress">
+    <span id="progressText" class="progress-text">검수 0 / 0</span>
+    <div id="progressBar" class="bar" role="progressbar" aria-label="검수 진행" aria-valuemin="0" aria-valuenow="0" aria-valuemax="0">
+      <div id="progressFill" class="bar-fill"></div>
+    </div>
+  </div>
+  <div class="top-actions">
+    <span id="saveState" class="save-state" role="status" aria-live="polite"></span>
+    <a id="srtLink" class="btn" href="/srt" download>SRT 받기</a>
+  </div>
+</header>
+
+<main class="work">
+  <section class="stage" aria-label="영상과 고치기">
+    <div class="player-area">
+      <div id="player" class="player">
+        <video id="video" playsinline preload="metadata"></video>
+        <div id="overlay" class="overlay" aria-hidden="true"></div>
+        <div id="videoMsg" class="video-msg" hidden></div>
+      </div>
+    </div>
+
+    <div class="timeline">
+      <div id="strip" class="strip" role="group" aria-label="영상 전체에서 의심 자막이 있는 곳. 누르면 그 자막으로 갑니다" title="의심 자막이 있는 곳입니다. 누르면 그 자막으로 갑니다">
+        <div id="stripHead" class="strip-head"></div>
+      </div>
+      <input id="seek" class="seek" type="range" min="0" max="1000" step="1" value="0" aria-label="재생 위치">
+    </div>
+
+    <div class="controls">
+      <button id="playBtn" class="btn play" type="button">재생</button>
+      <span id="clock" class="clock">0:00 / 0:00</span>
+      <span class="spacer"></span>
+      <label class="check"><input id="loopChk" type="checkbox"> 구간 반복</label>
+      <label class="speed">속도
+        <select id="rate">
+          <option value="0.75">0.75배</option>
+          <option value="1" selected>1배</option>
+          <option value="1.25">1.25배</option>
+          <option value="1.5">1.5배</option>
+          <option value="2">2배</option>
+        </select>
+      </label>
+    </div>
+
+    <div id="editor" class="editor">
+      <div class="meta">
+        <span id="edTime" class="ed-time"></span>
+        <span id="edSpeaker" class="chip"></span>
+        <span id="edLevel" class="level"></span>
+        <span id="edDone" class="done-mark" hidden></span>
+      </div>
+      <div id="edReason" class="reason"></div>
+      <div id="edGloss" class="gloss" hidden>
+        <span id="edGlossText"></span>
+        <button id="glossUndo" class="link" type="button">고치기 전 글자로</button>
+      </div>
+
+      <div class="options-label">들린 후보 <span class="hint">숫자 키 1~9</span></div>
+      <ol id="options" class="options"></ol>
+
+      <label class="text-label" for="text">자막 글자 <span class="hint">직접 고칠 수 있습니다</span></label>
+      <textarea id="text" class="text" rows="2" spellcheck="false" autocomplete="off"></textarea>
+
+      <div class="actions">
+        <button id="prevBtn" class="btn" type="button">이전</button>
+        <button id="nextBtn" class="btn" type="button">다음</button>
+        <button id="revertBtn" class="btn ghost" type="button">원래 글자로</button>
+        <span class="spacer"></span>
+        <span class="keys">Enter 확인 · ↑↓ 이동 · 스페이스 재생/멈춤</span>
+        <button id="confirmBtn" class="btn primary" type="button">확인하고 다음</button>
+      </div>
+    </div>
+  </section>
+
+  <aside class="list-pane" aria-label="자막 목록">
+    <div class="list-head">
+      <div class="seg">
+        <button id="showSuspect" type="button" aria-pressed="true">의심만 보기 <b id="countSuspect">0</b></button>
+        <button id="showWide" type="button" aria-pressed="false" title="확실하지만 인식기끼리 결과가 달랐던 자막까지">넓게 보기 <b id="countWide">0</b></button>
+        <button id="showAll" type="button" aria-pressed="false">전체 보기 <b id="countAll">0</b></button>
+      </div>
+    </div>
+    <ol id="list" class="list"></ol>
+    <p id="listEmpty" class="list-empty" hidden></p>
+  </aside>
+</main>
+
+<script src="/app.js"></script>
+</body>
+</html>
