@@ -1,0 +1,194 @@
+{
+  "_comment": "Values measured from 10 Shorts of a movie-review channel (2026-11). Text sizes are GLYPH HEIGHTS in px on the 1080-wide canvas; the font size is derived per font. Edit here, not in code, to match your own channel.",
+  "canvas": [
+    1080,
+    1920
+  ],
+  "layout": "titled",
+  "layouts": {
+    "titled": {
+      "_comment": "channel template: black title bar, ~square video window, work-title bar",
+      "window": [
+        0,
+        392,
+        1080,
+        1136
+      ],
+      "title_box": [
+        31,
+        14,
+        1018,
+        372
+      ],
+      "work_title_center_y": 1716,
+      "subtitle_center_y": 0.861,
+      "subtitle_center_y_two_line": 0.83
+    },
+    "full": {
+      "_comment": "full-bleed 9:16 crop, title drawn over the picture",
+      "window": [
+        0,
+        0,
+        1080,
+        1920
+      ],
+      "title_box": [
+        60,
+        130,
+        960,
+        300
+      ],
+      "work_title_center_y": null,
+      "subtitle_center_y": 0.72,
+      "subtitle_center_y_two_line": 0.7
+    }
+  },
+  "fonts": {
+    "_comment": "First existing entry wins. Entry = path, 'path#index' for a .ttc face, or a glob. Put your own font file FIRST. The last two entries are system fonts (macOS, then Windows) so rendering always works.",
+    "subtitle": [
+      "~/Library/Fonts/SB 어그로OTF M.otf",
+      "/System/Library/AssetsV2/com_apple_MobileAsset_Font8/*/AssetData/BMDoHyeon-Regular.otf",
+      "~/Library/Fonts/Pretendard-Black.otf",
+      "~/Library/Fonts/NotoSansKR-Black.ttf",
+      "/System/Library/Fonts/AppleSDGothicNeo.ttc",
+      "C:/Windows/Fonts/malgunbd.ttf"
+    ],
+    "emphasis": [
+      "~/Library/Fonts/SB 어그로OTF B.otf",
+      "~/Library/Fonts/SB 어그로OTF M.otf",
+      "~/Library/Fonts/Pretendard-Black.otf",
+      "~/Library/Fonts/NotoSansKR-Black.ttf",
+      "/System/Library/Fonts/AppleSDGothicNeo.ttc",
+      "C:/Windows/Fonts/malgunbd.ttf"
+    ],
+    "title": [
+      "~/Library/Fonts/SB 어그로OTF M.otf",
+      "~/Library/Fonts/SB 어그로OTF B.otf",
+      "~/Library/Fonts/Pretendard-Black.otf",
+      "~/Library/Fonts/NotoSansKR-Black.ttf",
+      "/System/Library/Fonts/AppleSDGothicNeo.ttc",
+      "C:/Windows/Fonts/malgunbd.ttf"
+    ],
+    "work_title": [
+      "/System/Library/AssetsV2/com_apple_MobileAsset_Font8/*/AssetData/NanumMyeongjo.ttc#2",
+      "/System/Library/Fonts/Supplemental/AppleMyungjo.ttf",
+      "/System/Library/Fonts/AppleSDGothicNeo.ttc",
+      "C:/Windows/Fonts/malgunbd.ttf"
+    ]
+  },
+  "subtitle": {
+    "_comment": "regular: 74 lines / emphasis: 21 lines measured on 10 Shorts. scale_x is for the listed font; re-measure when the font changes.",
+    "max_width_ratio": 0.95,
+    "word_gap_ratio": 0.306,
+    "line_gap_px": 16,
+    "regular": {
+      "glyph_height": 68,
+      "slant_deg": 10,
+      "outline": 5,
+      "shadow": [
+        1,
+        1
+      ],
+      "scale_x": 0.93,
+      "colors": {
+        "narration": "#FCFCFC",
+        "dialogue": "#FBFF0A"
+      },
+      "_comment": "glyph_height 68 renders an ink box of ~64 px, the median measured on real lines (0.059 x frame width)",
+      "char_gap_ratio": -0.06,
+      "narration_suffix": ".."
+    },
+    "emphasis": {
+      "rest_glyph_height": 90,
+      "keyword_scale": 1.2,
+      "slant_deg": 10,
+      "outline": 3,
+      "shadow": [
+        6,
+        4
+      ],
+      "scale_x": 0.93,
+      "keyword_color": "#E60003",
+      "rest_color": "#FDFDFD",
+      "center_y": 0.847,
+      "rule": "learned",
+      "max_ratio": 0.3,
+      "max_per_keyword": 2,
+      "wrap_chars": 10,
+      "glossary": [],
+      "_comment": "rest 90 -> ~86 px ink (0.080 x width); keyword = rest x keyword_scale (measured median 1.16, mean 1.20). rule: learned = data/emphasis_model.json (fallback when the LLM selection step was not run)",
+      "char_gap_ratio": -0.03
+    }
+  },
+  "title": {
+    "_comment": "upright, no outline. Plain words in a line that also has coloured words are drawn small (auto_hierarchy).",
+    "glyph_height": 87,
+    "min_glyph_height": 56,
+    "small_scale": 0.74,
+    "auto_hierarchy": true,
+    "max_lines": 3,
+    "line_gap_px": 24,
+    "word_gap_ratio": 0.3,
+    "scale_x": 0.89,
+    "colors": {
+      "base": "#FBFDFC",
+      "em1": "#FAFF0A",
+      "em2": "#E60003",
+      "em3": "#F2ACB2"
+    },
+    "min_squeeze": 0.78,
+    "tight_word_gap_ratio": 0.14
+  },
+  "subtitle_chunking": {
+    "_comment": "weights tuned by random search against the break positions of 10 hand-made Shorts",
+    "lo_chars": 4,
+    "hi_chars": 11,
+    "under_w": 0.3,
+    "over_w": 1.5,
+    "max_chars": 12,
+    "hard_max_chars": 16,
+    "wrap_chars": 13,
+    "max_words": 6,
+    "chunk_const": 3.0,
+    "ling_w": 1.0,
+    "gap_w": 1.5,
+    "gap_min": 0.2,
+    "tiny_pen": 2.5,
+    "orphan_pen": 2.0,
+    "max_dur": 2.4,
+    "min_dur": 0.4,
+    "hard_gap": 0.6,
+    "hold": 0.15,
+    "close_gap": 0.35,
+    "lead": 0.06
+  },
+  "framing": {
+    "sample_interval": 0.3,
+    "min_samples": 3,
+    "max_samples": 14,
+    "detect_width": 1280,
+    "min_face_conf": 0.5,
+    "min_face_height": 0.07,
+    "second_face_ratio": 0.45,
+    "group_fit_ratio": 0.92,
+    "pan_threshold": 0.2,
+    "pan_min_shot": 1.2,
+    "snap_ratio": 0.05,
+    "low_conf_presence": 0.5,
+    "low_conf_score": 0.6,
+    "min_shot": 0.4,
+    "scene_threshold": 3.0,
+    "pan_max_speed": 0.35
+  },
+  "work_title": {
+    "_comment": "real Shorts use the work's logo image here (ink box about 145 px tall, 490-620 px wide, centre y 1716)",
+    "glyph_height": 140,
+    "char_gap_ratio": 0.22,
+    "color": "#B4B4B4",
+    "logo_height": 146,
+    "logo_max_width": 620
+  },
+  "grades": {
+    "_comment": "Off by default (--grade <name>). Each preset is the per-channel curve (BGR order) fitted between one real Short and its long-form source on matched shots: out = lift + gain * in^gamma. A grade is a per-work choice, not a channel constant."
+  }
+}

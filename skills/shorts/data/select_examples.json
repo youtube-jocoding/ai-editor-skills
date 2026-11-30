@@ -1,0 +1,7 @@
+{
+ "_comment": "내 채널의 쇼츠 예시를 넣는 곳. 비어 있어도 동작한다. shorts 한 편의 꼴: {id, title, work, duration, views, days, n_words, text}. prompt_examples 는 대본 전체를 보여 줄 편의 id 목록. stats 는 넣지 않으면 일반적인 길이 안내가 쓰인다.",
+ "source": "",
+ "stats": null,
+ "prompt_examples": [],
+ "shorts": []
+}

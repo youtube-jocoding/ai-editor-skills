@@ -1,0 +1,16 @@
+# shorts: tested with Python 3.12 on Apple Silicon (macOS), installed with uv.
+#   uv venv .venv --python 3.12
+#   uv pip install --python .venv/bin/python -r requirements.txt
+# System tools: ffmpeg + ffprobe on PATH (no libass/drawtext needed; text is drawn with Pillow).
+numpy>=2.0
+opencv-python>=4.10
+pillow>=10.0
+scenedetect>=0.6.4
+scipy>=1.13
+requests>=2.31
+# Apple Vision (faces, people, saliency, OCR). Without it the YuNet fallback finds faces only.
+pyobjc-framework-Vision>=10.0; sys_platform == "darwin"
+pyobjc-framework-Quartz>=10.0; sys_platform == "darwin"
+
+# Optional, only for `--asr mlx` (local transcription, no API key):
+# mlx-whisper>=0.4

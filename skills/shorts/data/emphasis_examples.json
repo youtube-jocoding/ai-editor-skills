@@ -1,0 +1,11 @@
+{
+ "_comment": "내 채널의 쇼츠에서 강조 자막 예시를 넣는 곳. 비어 있어도 동작한다. examples 한 편의 꼴: {id, work, title, lines:[{role:'narration'|'dialogue', text, emph:true|false, marked:'«핵심어»가 든 글'}]}",
+ "guide": {
+  "count_range_per_100_lines": [
+   20,
+   35
+  ],
+  "summary_ko": ""
+ },
+ "examples": []
+}
