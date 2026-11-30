@@ -1,0 +1,5 @@
+# narration, core only (API synthesis + Scribe round-trip check). The full set is requirements.txt.
+requests>=2.31
+numpy>=1.26
+soundfile>=0.12
+scipy>=1.11

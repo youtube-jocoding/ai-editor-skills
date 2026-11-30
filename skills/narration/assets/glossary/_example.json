@@ -1,0 +1,51 @@
+{
+  "schema": "aieditor.glossary/1",
+  "kind": "work",
+  "slug": "example",
+  "title": {
+    "ko": "라이어",
+    "ja": null,
+    "ja_reading": null
+  },
+  "terms": [
+    {
+      "term": "민준호",
+      "type": "character",
+      "aliases": [
+        "민주노",
+        "민준오"
+      ]
+    },
+    {
+      "term": "라이어",
+      "type": "title",
+      "ja": {
+        "text": "ライアー",
+        "reading": "らいあー"
+      },
+      "aliases": [
+        "라이언"
+      ]
+    },
+    {
+      "term": "금토",
+      "type": "term",
+      "reading": "금 토"
+    },
+    {
+      "term": "100억",
+      "type": "term",
+      "reading": "백억"
+    },
+    {
+      "term": "OTT",
+      "type": "term",
+      "reading": "오티티"
+    },
+    {
+      "term": "Netflix",
+      "type": "brand",
+      "reading": "넷플릭스"
+    }
+  ]
+}

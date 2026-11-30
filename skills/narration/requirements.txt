@@ -1,0 +1,12 @@
+# core (always)
+requests>=2.31
+numpy>=1.26
+soundfile>=0.12
+# optional: better resampling when sentences come back at different sample rates
+scipy>=1.11
+# optional: local ASR for the round-trip check (Apple Silicon). Without it the ElevenLabs Scribe API is used when ELEVENLABS_API_KEY is set.
+mlx-whisper>=0.4
+# optional: speaker similarity (ECAPA). Used only when --ref-dir / AIEDITOR_NARRATION_REF_DIR points at real narrator clips.
+speechbrain>=1.0
+torch>=2.2
+torchaudio>=2.2
