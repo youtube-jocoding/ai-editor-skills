@@ -1,5 +1,5 @@
 #!/bin/bash
-# AI 편집자 스킬 묶음 설치 (macOS).
+# AI 직원 스킬 묶음 설치 (macOS).
 #
 #   bash install.sh                 ~/ai-employee 에 설치
 #   bash install.sh ~/다른폴더        다른 폴더에 설치

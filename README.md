@@ -1,6 +1,8 @@
-# AI 편집자 스킬 묶음
+# AI 직원 스킬 묶음
 
-조코딩 맥북가이버 2화(지무비 편)에서 쓴 스킬을 누구나 쓸 수 있게 정리한 묶음입니다. [Hermes Agent](https://hermes-agent.nousresearch.com)에 넣고 Slack에서 한 줄로 시킵니다.
+조코딩 맥북가이버 2화(지무비 편)에서 AI 직원에게 넣은 스킬을 누구나 쓸 수 있게 정리한 묶음입니다. [Hermes Agent](https://hermes-agent.nousresearch.com)에 넣고 Slack에서 한 줄로 시킵니다.
+
+지금 들어 있는 것은 영상 편집팀의 일(자막, 쇼츠, 내레이션, 컷 영상)입니다. AI 직원에게 맡길 수 있는 일은 편집만이 아닙니다. 스킬은 일하는 법을 적은 폴더(`SKILL.md` 한 장과 실행 프로그램)라서, 다른 일도 같은 모양으로 만들어 옆에 넣으면 됩니다. 내 일을 스킬로 만드는 방법은 아래 안내의 '내 일에 응용하기'에 있습니다.
 
 처음부터 따라 하는 안내(설치, Slack 연결, 붙여 넣을 프롬프트)는 https://jocoding.net/macbookguyver/gmovie/ 에 있습니다.
 
